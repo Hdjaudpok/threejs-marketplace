@@ -1,0 +1,16 @@
+{
+  "name": "threejs-marketplace",
+  "owner": {
+    "name": "Hdjaudpok"
+  },
+  "plugins": [
+    {
+      "name": "threejs-engineer",
+      "description": "Professional Three.js engineering assistant for scenes, geometry, shaders, and animation",
+      "source": {
+        "source": "github",
+        "repo": "Hdjaudpok/threejs-engineer"
+      }
+    }
+  ]
+}
